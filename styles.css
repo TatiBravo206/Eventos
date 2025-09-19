@@ -1,0 +1,155 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg: #f9f9fb;
+    --card: #ffffff;
+    --accent: #06440e;
+    --text: #222;
+    --gap: 1rem;
+    --radius: 10px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--bg);
+    padding: 1.25rem;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--card);
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius);
+    box-shadow: 0 6px 18px rgba(12, 12, 12, 0.1);
+}
+
+.logo {
+    font-size: 2rem;
+    color: var(--accent);
+    font-family: "Brush Script MT", cursive;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-list a {
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+.hero {
+    margin-top: 1rem;
+    padding: 2rem;
+    background: linear-gradient(180deg, rgba(138, 43, 226, 0.1), rgba(138, 43, 226, 0.03));
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+.cta {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    background: var(--accent);
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+.container {
+    margin-top: 1.5rem;
+    padding: 1.25rem;
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px rgba(12, 12, 12, 0.08);
+
+}
+
+.intro-servicios {
+    font-size: 1.1rem;
+    color: #444;
+    margin: 0.5rem 0 1.5rem;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.lista {
+    text-align: center;
+}
+
+.ser {
+    text-align: center;
+    line-height: 2.5;
+}
+
+ul {
+    list-style: none;
+}
+
+.for {
+    text-align: center;
+    line-height: 2.5;
+}
+
+.img {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.img img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+input,
+select {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+}
+
+button:hover {
+    background: #6a1bb9;
+}
+
+.site-footer {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-list {
+        flex-wrap: wrap;
+    }
+}

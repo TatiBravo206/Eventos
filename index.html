@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reservas de Eventos</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!--inicio y menu-->
+    <header class="site-header">
+        <h1 class="logo">PartyHub</h1>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#reserva">Reservar</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- sobre el sitio -->
+        <section id="inicio" class="hero">
+            <h2>Bienvenidos a PartyHub</h2>
+            <p>Organiza con nosotros tu evento soñado, puedes reservar espacios para bodas, cumpleaños, conferencias y
+                más.
+                Con nuestros mejores asesores, espacios modernos y bien equipados para tus eventos todo como tu lo
+                desees</p>
+            <a class="cta" href="#reserva">Haz YA! tu reserva</a>
+        </section>
+        <!--imagen1-->
+        <section id="imagen" class="img">
+            <img src="img\15.jpg" alt="imagen 15 años">
+        </section>
+        <!-- Servicios -->
+        <section id="servicios" class="container">
+            <h3 class="ser">Nuestros Servicios</h3>
+            <p class="intro-servicios">
+                En PartyHub nos especializamos en hacer realidad tus celebraciones.
+                Desde pequeños encuentros familiares hasta grandes espectáculos, contamos con la experiencia
+                y los espacios ideales para cada ocasión como.
+            </p>
+            <ul class="lista">
+                <li>🎂 Fiestas de cumpleaños</li>
+                <li>💍 Bodas y celebraciones</li>
+                <li>🏢 Conferencias y reuniones</li>
+                <li>🎶 Espectáculos</li>
+            </ul>
+        </section>
+
+        <!--imagen2-->
+        <section id="imagen" class="img">
+            <img src="img\boda.jpg" alt="imagen boda">
+        </section>
+
+        <!-- Formulario de reserva -->
+        <section id="reserva" class="container">
+            <h3 class="for">Formulario de Reserva</h3>
+            <form>
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required />
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required />
+
+                <label for="evento">Tipo de evento:</label>
+                <select id="evento" name="evento">
+                    <option value="cumpleaños">Cumpleaños</option>
+                    <option value="boda">Boda</option>
+                    <option value="conferencia">Conferencia</option>
+                    <option value="otro">Otro</option>
+                </select>
+
+                <label for="fecha">Fecha del evento:</label>
+                <input type="date" id="fecha" name="fecha" required />
+
+                <button type="submit" class="cta">Enviar reserva</button>
+            </form>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="container">
+            <h3>Contacto</h3>
+            <p>Correo: <a href="mailto:info@parthyhub.com">info@partyhub.com</a></p>
+            <p>Teléfono: +57 123 456 789</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> — PartyHub</p>
+    </footer>
+
+    <script>
+        // Script para mostrar el año actual
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
